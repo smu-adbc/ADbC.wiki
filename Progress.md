@@ -9,8 +9,8 @@ The following module list is from the [legacy version](http://adbc.kennesaw.edu)
     - ~Scenario-to-ER~
     - ~ER-to-Tables~
     - Normalization
-    - **Denormalization**
-    - **Anomalies**
+    - ~Denormalization~
+    - ~Anomalies~
 - SQL
     - Interactive SQL
     - SQL Pseudocode
